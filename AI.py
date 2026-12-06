@@ -1,6 +1,6 @@
 from zhipuai import ZhipuAI
 
-client = ZhipuAI(api_key="8a11fbc5bda34a2c8a53d1d7262586dc.v4YXOpYXyXEGcZqU")
+client = ZhipuAI(api_key="")
 
 jilu = []
 while True:
